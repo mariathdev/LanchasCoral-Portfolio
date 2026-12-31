@@ -1,8 +1,8 @@
 <h1 align="center">Lanchas Coral</h1>
 <p align="center"><strong>Duas lanchas de 36 pés, dois jeitos de navegar.</strong></p>
-<p align="center"><a href="https://mariathdev.github.io/LanchasCoral-Portfolio/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
+<p align="center"><a href="https://coral.waguri.dev/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
-[![Página inicial de Lanchas Coral](telas/1.webp)](https://mariathdev.github.io/LanchasCoral-Portfolio/)
+[![Página inicial de Lanchas Coral](telas/1.webp)](https://coral.waguri.dev/)
 
 Desenvolvi o catálogo para quem ainda está escolhendo a embarcação. No comparador, a pessoa consegue ver o que muda entre as versões aberta e cabinada antes de pedir uma proposta.
 
@@ -20,7 +20,7 @@ Desenvolvi o catálogo para quem ainda está escolhendo a embarcação. No compa
 
 ## Como explorar
 
-Abra o [tour](https://mariathdev.github.io/LanchasCoral-Portfolio/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
+Abra o [tour](https://coral.waguri.dev/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
 
 Esta edição de portfólio contém apenas o visualizador em HTML, CSS e JavaScript e as capturas selecionadas.
 
