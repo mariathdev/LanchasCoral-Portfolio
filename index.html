@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>Lanchas Coral · Matheus Mariath</title
+  ><link rel="stylesheet" href="style.css" />
+  <script defer src="tour.js"></script>
+  <body>
+    <header>
+      <a href="https://github.com/mariathdev">Matheus Mariath</a
+      ><a href="https://github.com/mariathdev/LanchasCoral-Portfolio"
+        >Ver no GitHub ↗</a
+      >
+    </header>
+    <main>
+      <section>
+        <div>
+          <small>Catálogo náutico</small>
+          <h1>Lanchas Coral</h1>
+          <p>
+            Desenvolvi o catálogo para quem ainda está escolhendo a embarcação.
+            No comparador, a pessoa consegue ver o que muda entre as versões
+            aberta e cabinada antes de pedir uma proposta.
+          </p>
+          <nav aria-label="Telas">
+            <button aria-pressed="true">Início</button
+            ><button aria-pressed="false">Modelos</button
+            ><button aria-pressed="false">Comparação</button
+            ><button aria-pressed="false">No celular</button>
+          </nav>
+        </div>
+        <div class="steps">
+          <button id="prev" aria-label="Anterior">←</button
+          ><output>01 / 04</output
+          ><button id="next" aria-label="Próxima">→</button>
+        </div>
+      </section>
+      <article aria-live="polite">
+        <figure>
+          <a
+            href="telas/1.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Início"
+            ><img src="telas/1.webp" alt="Lanchas Coral · Início"
+          /></a>
+          <figcaption>
+            A foto ocupa a primeira tela. Quem já sabe o que procura pode ir
+            direto aos modelos ou falar com um especialista.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/2.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Modelos"
+            ><img src="telas/2.webp" alt="Lanchas Coral · Modelos"
+          /></a>
+          <figcaption>
+            Organizei as versões por família. Comprimento, potência e lotação
+            ficam logo abaixo de cada foto.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/3.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Comparação"
+            ><img src="telas/3.webp" alt="Lanchas Coral · Comparação"
+          /></a>
+          <figcaption>
+            Na Coral 36, o comprimento é o mesmo. Alinhei as medidas das duas
+            versões para facilitar a leitura das diferenças.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/4.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar No celular"
+            ><img src="telas/4.webp" alt="Lanchas Coral · No celular"
+          /></a>
+          <figcaption>
+            Mantive as duas colunas no celular. Dá para conferir a capacidade
+            das duas lanchas sem alternar entre fichas.
+          </figcaption>
+        </figure>
+      </article>
+    </main>
+    <footer>
+      Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a>
+    </footer>
+  </body>
+</html>
